@@ -1,0 +1,1 @@
+NOTE: This implementation is intended for QUALITATIVE ANALYSIS only. When measuring high-velocity blood flow, be cautious of potential undersampling (aliasing artifacts). Ensure that the Doppler shift does not exceed the Nyquist limit (PRF / 2), otherwise the measured flow direction and velocity profile will be distorted.
